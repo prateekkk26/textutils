@@ -67,12 +67,12 @@ export const Layout = ({ children }) => {
     <Container>
       <Header>
         <Nav>
-          <Logo to="/">TextUtils</Logo>
+          <Logo to="/">TexxtUtils</Logo>
         </Nav>
       </Header>
       <Main>{children}</Main>
       <Footer>
-        <div>© {new Date().getFullYear()} TextUtils. All processing happens locally in your browser.</div>
+        <div>© {new Date().getFullYear()} TexxtUtils. All processing happens locally in your browser.</div>
         <FooterLinks>
           <FooterLink to="/privacy-policy">Privacy Policy</FooterLink>
         </FooterLinks>

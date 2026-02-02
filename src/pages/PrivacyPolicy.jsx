@@ -50,7 +50,7 @@ const PrivacyPolicy = () => {
 
           <h2>Overview</h2>
           <p>
-            TextUtils is committed to protecting your privacy. This privacy policy 
+            TexxtUtils is committed to protecting your privacy. This privacy policy 
             explains how we handle your data when you use our text utility tools.
           </p>
 
@@ -63,7 +63,7 @@ const PrivacyPolicy = () => {
 
           <h2>How It Works</h2>
           <p>
-            TextUtils is a frontend-only application. When you paste or type text into 
+            TexxtUtils is a frontend-only application. When you paste or type text into 
             any of our tools:
           </p>
           <ul>
@@ -76,21 +76,21 @@ const PrivacyPolicy = () => {
 
           <h2>Third-Party Services</h2>
           <p>
-            TextUtils does not use any third-party services that would have access to 
+            TexxtUtils does not use any third-party services that would have access to 
             your text data. The website is designed to function completely independently 
             without external data processing services.
           </p>
 
           <h2>Browser Storage</h2>
           <p>
-            TextUtils does not use localStorage, sessionStorage, or any other browser 
+            TexxtUtils does not use localStorage, sessionStorage, or any other browser 
             storage mechanisms to save your text. When you refresh the page or close 
             the browser, your text is cleared.
           </p>
 
           <h2>Cookies</h2>
           <p>
-            TextUtils does not use cookies to track users or store any information 
+            TexxtUtils does not use cookies to track users or store any information 
             about your usage or text content.
           </p>
 

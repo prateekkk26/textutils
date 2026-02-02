@@ -133,6 +133,56 @@ const tools = [
     name: 'Reverse Text',
     description: 'Reverse characters, words, or lines in your text.',
     url: '/reverse-text'
+  },
+  {
+    name: 'Remove Duplicate Lines',
+    description: 'Remove duplicate lines while preserving order.',
+    url: '/remove-duplicate-lines'
+  },
+  {
+    name: 'Add Line Numbers',
+    description: 'Add line numbers to each line of text.',
+    url: '/add-line-numbers'
+  },
+  {
+    name: 'Remove HTML Tags',
+    description: 'Strip all HTML tags from text, leaving only plain content.',
+    url: '/remove-html-tags'
+  },
+  {
+    name: 'Extract Emails',
+    description: 'Extract all email addresses from text automatically.',
+    url: '/extract-emails'
+  },
+  {
+    name: 'Extract URLs',
+    description: 'Extract all URLs and web links from text.',
+    url: '/extract-urls'
+  },
+  {
+    name: 'Remove Special Characters',
+    description: 'Remove special characters or keep only alphanumeric text.',
+    url: '/remove-special-characters'
+  },
+  {
+    name: 'Add Prefix/Suffix to Lines',
+    description: 'Add text to the start or end of each line.',
+    url: '/add-prefix-suffix'
+  },
+  {
+    name: 'Text Splitter',
+    description: 'Split text by delimiter into separate lines.',
+    url: '/text-splitter'
+  },
+  {
+    name: 'Text Joiner',
+    description: 'Join multiple lines with a delimiter.',
+    url: '/text-joiner'
+  },
+  {
+    name: 'Count Occurrences',
+    description: 'Count how many times a word or phrase appears.',
+    url: '/count-occurrences'
   }
 ];
 

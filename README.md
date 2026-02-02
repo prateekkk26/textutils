@@ -1,4 +1,4 @@
-# TextUtils
+# TexxtUtils
 
 A fast, simple, privacy-friendly website that provides common text formatting and cleanup utilities. All processing happens locally in the browser - no backend, no APIs, no data storage.
 
